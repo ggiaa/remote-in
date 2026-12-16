@@ -8,7 +8,7 @@ const DOWNLOADS = [
     os: "Windows",
     spec: "Windows 10 / 11",
     buttonLabel: "Unduh .exe",
-    href: "#download-windows",
+    href: "https://github.com/ggiaa/remote-in/releases/download/v0.1.0/RemoteIn-Setup-0.1.0.exe",
     status: "ready" as const,
     cardBg: "from-rose-50/80 via-white to-white",
     borderActive: "border-rose-600 ring-2 ring-rose-600/15",
